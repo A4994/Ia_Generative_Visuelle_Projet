@@ -50,3 +50,7 @@ Les générateurs sont rechargés depuis `results/checkpoints/` s'ils existent. 
 | demo/ | Application Gradio et scénario de la vidéo |
 | report/ | Rapport final |
 | docs/ | Licences, fiche du modèle, éthique |
+
+## Auteures
+
+Fadwa Nhili, Manal Mouhib, Imane Izmar
