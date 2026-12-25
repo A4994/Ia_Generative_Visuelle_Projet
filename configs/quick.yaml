@@ -1,0 +1,21 @@
+# Test rapide de bout en bout (résultats sans valeur scientifique)
+DATASET: dermamnist
+SIZE: 64
+MAX_TRAIN: 10000
+RETRAIN: true
+SEEDS:
+- 0
+ZDIM: 128
+BATCH: 128
+SAMPLING_ALPHA: 0.5
+BETA_VAE: 0.5
+N_SYN_LIST:
+- 250
+N_TSTR_PER_CLASS: 200
+CLF_EPOCHS: 4
+VAE_EPOCHS: 4
+GAN_EPOCHS: 4
+MASK_EPOCHS: 3
+CLF_WIDTH: 32
+CLF_DOWN: 1
+GEN_CH: 64

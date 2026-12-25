@@ -1,0 +1,8 @@
+cvae(+1000) − baseline    | rare_f1    : +0.084  IC95% [-0.039, +0.205]  → non distinguable du bruit
+cvae(+1000) − baseline    | rare_recall: -0.015  IC95% [-0.125, +0.095]  → non distinguable du bruit
+cvae(+1000) − duplication | rare_f1    : -0.058  IC95% [-0.236, +0.102]  → non distinguable du bruit
+cvae(+1000) − duplication | rare_recall: -0.115  IC95% [-0.290, +0.063]  → non distinguable du bruit
+cgan(+1000) − baseline    | rare_f1    : +0.020  IC95% [-0.100, +0.126]  → non distinguable du bruit
+cgan(+1000) − baseline    | rare_recall: +0.013  IC95% [-0.126, +0.123]  → non distinguable du bruit
+cgan(+1000) − duplication | rare_f1    : -0.121  IC95% [-0.217, -0.037]  → significatif
+cgan(+1000) − duplication | rare_recall: -0.087  IC95% [-0.188, +0.000]  → non distinguable du bruit

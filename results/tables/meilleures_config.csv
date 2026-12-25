@@ -1,0 +1,4 @@
+Unnamed: 0,method,n_syn,acc,bal_acc,macro_f1,rare_recall,rare_f1,rare_auc
+9,duplication,250,0.8,0.664,0.668,0.551,0.592,0.98
+10,duplication,500,0.801,0.65,0.66,0.507,0.578,0.984
+11,duplication,1000,0.802,0.644,0.658,0.507,0.572,0.984

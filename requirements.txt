@@ -1,0 +1,12 @@
+torch
+medmnist
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+pillow
+tqdm
+pyyaml
+gradio
+jupyter

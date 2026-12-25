@@ -1,0 +1,4 @@
+method,acc_mean,acc_std,bal_acc_mean,bal_acc_std,macro_f1_mean,macro_f1_std,rare_recall_mean,rare_recall_std,rare_f1_mean,rare_f1_std,rare_auc_mean,rare_auc_std
+TSTR_cgan,0.515,0.043,0.383,0.033,0.274,0.02,0.203,0.1,0.12,0.049,0.8,0.02
+TSTR_cvae,0.189,0.005,0.249,0.009,0.13,0.005,0.0,0.0,0.0,0.0,0.567,0.03
+baseline,0.787,0.023,0.628,0.016,0.616,0.028,0.406,0.109,0.428,0.095,0.958,0.009
